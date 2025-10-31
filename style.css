@@ -1,0 +1,105 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER - CABEÇALHO */
+header {
+    background-color: #007bff; /* Azul vibrante */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+/* FILTRO */
+.filtro-container {
+    margin-bottom: 20px;
+}
+
+#filtro {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* CARTÕES DE EVENTOS */
+#lista-eventos {
+    display: grid;
+    gap: 20px;
+    /* Design responsivo: 1 coluna em mobile, 2 ou mais em desktop */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.cartao-evento {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    transition: transform 0.2s;
+}
+
+.cartao-evento:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cartao-evento h3 {
+    color: #28a745; /* Verde para destaque */
+    margin-bottom: 5px;
+}
+
+.descricao {
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    font-size: 0.8em;
+}
+
+footer a {
+    color: #ffd700; /* Amarelo para links */
+    text-decoration: none;
+}

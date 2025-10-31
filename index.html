@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos | Sertãozinho em Ação - Projeto de Extensão</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <h1>Sertãozinho em Ação: Eventos Comunitários </h1>
+        <p>Projeto de Extensão do Curso de Ciência da Computação</p>
+    </header>
+
+    <main>
+        <section id="sobre-o-projeto">
+            <h2>Sobre o Projeto de Extensão</h2>
+            <p>
+                Este site foi desenvolvido como um Projeto de Extensão no Curso de Ciência da Computação. 
+                Nosso objetivo é fazer um projeto que ajude a comunidade com um ambiente onde é possivel encontrar as datas e os locais dos eventos culturais da cidade.
+                Aqui, aplicamos o conhecimento adquirido na graduação para oferecer um recurso útil: a divulgação de eventos culturais e educativos de Sertãozinho.
+            </p>
+        </section>
+
+        <section id="eventos">
+            <h2>Próximos Eventos em Sertãozinho</h2>
+            <div class="filtro-container">
+                <label for="filtro">Filtrar por Categoria:</label>
+                <select id="filtro" onchange="filtrarEventos(this.value)">
+                    <option value="todos">Todos</option>
+                    <option value="educacao">Educação</option>
+                    <option value="tecnologia">Tecnologia</option>
+                    <option value="cultura">Cultura</option>
+                    <option value="saude">Saúde & Esportes</option>
+                </select>
+            </div>
+            
+            <div id="lista-eventos">
+
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto desenvolvido por Diego Franzo - Ciência da Computação.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
